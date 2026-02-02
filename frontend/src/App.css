@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f6f7fb; }
+
+.container { max-width: 900px; margin: 0 auto; padding: 16px; }
+.card {
+  background: white;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  margin-bottom: 14px;
+}
+
+.btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #2d6cdf;
+  color: #fff;
+  cursor: pointer;
+}
+.btn.secondary { background: #444; }
+
+.info { margin-top: 10px; }
+.error {
+  margin-top: 10px;
+  padding: 10px;
+  background: #ffe5e5;
+  color: #b00020;
+  border-radius: 10px;
+}
+
+.rowBetween {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.address, .listItem, .info {
+  word-break: break-all;
+}
+
+@media (max-width: 600px) {
+  .container { padding: 10px; }
+  .btn { width: 100%; } /* tombol jadi full biar enak di HP */
+}
+
+.list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; } /* grid */
+.listItem { border: 1px solid #eee; padding: 10px; border-radius: 10px; }
+.muted { color: #666; font-size: 0.9rem; }
