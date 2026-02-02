@@ -1,23 +1,32 @@
-# Soal 2 - Web3 DApp (Sepolia)
+# Soal 2 - Web3 DApp (Sepolia) | Local Deployment
 
 ## Identitas
 - Nama: Muchamad Yazid Ardani
 - NIM: 241111060
 - Kelas: Informatika B
 
-## Deskripsi
-Aplikasi Web3 sederhana (React + Express) yang terhubung ke MetaMask pada jaringan Sepolia.
-Frontend menampilkan alamat & saldo wallet, serta menampilkan daftar donasi dari smart contract.
-Backend menyediakan endpoint dummy: GET /api/transactions.
+## Deskripsi Singkat
+Aplikasi Web3 sederhana menggunakan React + Express + Ethers.js yang terhubung ke MetaMask pada jaringan Sepolia.
+Frontend menampilkan alamat & saldo wallet, serta menampilkan daftar donasi/transaksi yang dibaca dari smart contract (Sepolia).
+Backend menyediakan endpoint dummy GET /api/transactions.
 
 ## Struktur Folder
-- frontend/ (React + Ethers.js)
-- backend/ (Express API)
-- smart-contracts/ (Solidity)
+- frontend/ : React + Ethers.js (UI Web3)
+- backend/ : Express API (dummy transactions)
+- smart-contracts/ : Solidity smart contract (DonationContract)
 
-## Cara Menjalankan (Local)
+## Prasyarat
+- Node.js & npm
+- MetaMask extension (browser)
+- Network MetaMask: Sepolia testnet
+- SepoliaETH (testnet) untuk gas fee
 
-### 1) Backend (Express)
+---
+
+# Cara Menjalankan (Local)
+
+## 1 Jalankan Backend (Express)
+Masuk folder backend:
 ```bash
 cd backend
 npm install
