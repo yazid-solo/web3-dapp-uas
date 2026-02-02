@@ -31,3 +31,6 @@ Masuk folder backend:
 cd backend
 npm install
 npm start
+
+Link_vercel = https://web3-dapp-uas.vercel.app/
+Link_Github = https://github.com/yazid-solo/web3-dapp-uas
